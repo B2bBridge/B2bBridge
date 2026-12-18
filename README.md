@@ -3,12 +3,12 @@
 > **Connecting enterprise buyers with verified manufacturers through automated RFQ, quoting, and digital procurement portals.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub Pages](https://img.shields.io/badge/Website-b2bbridge.github.io-green)](https://b2bbridge.github.io)
+[![Website](https://img.shields.io/badge/Website-b2bbridge.github.io-green)](https://b2bbridge.github.io)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen)]()
 
 ---
 
-## 🌐 Overview
+## Overview
 
 **B2B BRIDGE** is an open-source digital infrastructure project that streamlines the connection between enterprise buyers and industrial manufacturers. We automate the entire procurement cycle — from RFQ submission to contract signing — through intelligent APIs and no-server web applications.
 
@@ -16,7 +16,7 @@ Built on the [SYL Programming Language](https://github.com/mustafa-soylu-full-st
 
 ---
 
-## 🔧 Core Modules
+## Core Modules
 
 | Module | Description |
 |---|---|
@@ -29,7 +29,7 @@ Built on the [SYL Programming Language](https://github.com/mustafa-soylu-full-st
 
 ---
 
-## 🏭 Who Is This For?
+## Who Is This For?
 
 - **Enterprise Procurement Teams** — reduce manual RFQ work by 80%
 - **Industrial Manufacturers** — receive qualified leads automatically
@@ -38,17 +38,32 @@ Built on the [SYL Programming Language](https://github.com/mustafa-soylu-full-st
 
 ---
 
-## 📦 Repositories
+## Repositories
 
-| Repository | Purpose | Link |
-|---|---|---|
-| **B2bBridge** | Core documentation & project hub | [→ This repo](https://github.com/B2bBridge/B2bBridge) |
-| **b2b-procurement-portal** | Full procurement portal source code | [→ Portal](https://github.com/B2bBridge/b2b-procurement-portal) |
-| **b2bbridge.github.io** | Official website | [→ Website](https://b2bbridge.github.io) |
+| Repository | Purpose |
+|---|---|
+| [B2bBridge](https://github.com/B2bBridge/B2bBridge) | Core documentation & project hub |
+| [b2b-procurement-portal](https://github.com/B2bBridge/b2b-procurement-portal) | Full procurement portal source code |
+| [b2bbridge.github.io](https://github.com/B2bBridge/b2bbridge.github.io) | Official website |
 
 ---
 
-## 🛠 Technology Stack
+## SYL Ecosystem
+
+This project is built on the following SYL tools:
+
+| Tool | Purpose |
+|---|---|
+| [SYL](https://github.com/mustafa-soylu-full-stack-developer/syl) | Core bilingual scripting language |
+| [SylAmbar](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | Browser-native JSON database |
+| [SylSir](https://github.com/mustafa-soylu-full-stack-developer/sylsir) | RSA-4096 + AES-256-GCM encryption |
+| [SylOz](https://github.com/mustafa-soylu-full-stack-developer/syloz) | Cryptographic hashing |
+| [SylGor](https://github.com/mustafa-soylu-full-stack-developer/sylgor) | Static site generator |
+| [SylCMS](https://github.com/mustafa-soylu-full-stack-developer/syl-cms) | Serverless CMS |
+
+---
+
+## Technology Stack
 
 ```
 Frontend     : HTML5, CSS3, Vanilla JS (zero dependencies)
@@ -61,49 +76,44 @@ Deployment   : GitHub Pages, Netlify, Vercel (free tier)
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
-# Clone the repository
 git clone https://github.com/B2bBridge/b2b-procurement-portal.git
-
 # No install needed — open index.html in your browser
-# Or deploy to any static hosting (GitHub Pages, Netlify, Vercel)
 ```
 
 ---
 
-## 🌍 Global B2B Market Context
+## Global B2B Market
 
-The global B2B e-commerce market is projected to reach **$36 trillion by 2026** (Statista, 2024). Key drivers:
-
-- **Digital procurement adoption** accelerating post-pandemic
-- **Supply chain resilience** demand after global disruptions
-- **API-first ERP integrations** replacing legacy EDI systems
-- **SME digitalization** programs in EU, USA, and emerging markets
+The global B2B e-commerce market is projected to reach **$36 trillion by 2026** (Statista, 2024).
+- Digital procurement adoption accelerating post-pandemic
+- 73% reduction in RFQ processing time (McKinsey)
+- 4.2x average ROI on procurement automation (Gartner 2024)
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+Pull requests are welcome. For major changes, open an issue first.
 
 ---
 
-## 📄 License
+## Contact
+
+Send a message via [GitHub Issues](https://github.com/B2bBridge/B2bBridge/issues)
+
+---
+
+## License
 
 MIT License — free to use, modify, and distribute.
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 This project is built on the **SYL Programming Language** ecosystem created by [Mustafa SOYLU](https://github.com/mustafa-soylu-full-stack-developer). The serverless, offline-first architecture that powers B2B BRIDGE was made possible by SYL's innovative approach to browser-native programming. Thank you, Mustafa, for open-sourcing this remarkable toolset.
 
-> *"The best procurement system is the one that gets out of the way."*
-
----
-
-**Website:** [b2bbridge.github.io](https://b2bbridge.github.io) | **Contact:** eposta_120@hadigidek.com.tr
+**Website:** [b2bbridge.github.io](https://b2bbridge.github.io)
